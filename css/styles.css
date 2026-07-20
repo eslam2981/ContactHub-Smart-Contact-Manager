@@ -136,6 +136,7 @@ body {
 .navbar-nav .nav-item>img {
     width: 45px;
     height: 45px;
+    object-fit: cover;
 }
 
 .modal-body::-webkit-scrollbar {

@@ -314,7 +314,6 @@ body {
     border-radius: 20px;
 }
 
-
 .sidebar-contact-item {
     transition: transform 0.2s ease, background-color 0.2s ease;
     cursor: pointer;
@@ -325,7 +324,7 @@ body {
     transform: translateX(4px);
 }
 
-/* Responsive for mobile  */
+/* Responsive for mobile */
 @media (max-width: 575.98px) {
     nav .left {
         gap: 0.5rem;
@@ -393,6 +392,7 @@ body {
 .contact-card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     background-color: var(--white);
+    box-shadow: 0 4px 12px var(--shadow-mini-card);
 }
 
 .contact-card:hover {
@@ -431,27 +431,35 @@ body {
 }
 
 .btn-action-icon:hover {
-    background-color: var(--gray-bg);
     color: var(--icon-hover-dark);
+    background-color: transparent;
+    border-color: transparent;
 }
 
-
-.btn-action-icon.btn-fav:hover {
+/* Active effects for specific action icons */
+.btn-action-icon.btn-fav.active {
     background-color: var(--fav-bg-hover);
     color: var(--fav-color);
 }
 
-.btn-action-icon.btn-emerg:hover {
+.btn-action-icon.btn-emerg.active {
     background-color: var(--emerg-bg-hover);
     color: var(--emerg-color);
 }
 
+/* Hover effects for specific action icons */
+.btn-action-icon.btn-fav:hover {
+    color: var(--fav-color);
+}
+
+.btn-action-icon.btn-emerg:hover {
+    color: var(--emerg-color);
+}
+
 .btn-action-icon.btn-edit:hover {
-    background-color: var(--edit-bg-hover);
     color: var(--edit-color);
 }
 
 .btn-action-icon.btn-delete:hover {
-    background-color: var(--emerg-bg-hover);
     color: var(--emerg-color);
 }

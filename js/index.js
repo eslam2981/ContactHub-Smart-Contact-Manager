@@ -239,11 +239,11 @@ function display(searchTerm = "") {
     let emergTagBadge = c.isEmergency ? `<span class="badge rounded-3 px-2 fw-semibold d-inline-flex align-items-center gap-1" style="font-size:0.75rem;background-color:rgba(220,53,69,0.1);color:#dc3545"><i class="fa-solid fa-heart-pulse" style="font-size:0.7rem"></i> Emergency</span>` : "";
 
     // Fav and Emerg button 
-    let favBtnClass   = c.isFavorite  ? "btn-fav active bg-warning bg-opacity-10 text-warning" : "btn-fav text-muted";
-    let emergBtnClass = c.isEmergency ? "btn-emerg active bg-danger bg-opacity-10 text-danger"  : "btn-emerg text-muted";
+    let favBtnClass   = c.isFavorite  ? "btn-fav active" : "btn-fav";
+    let emergBtnClass = c.isEmergency ? "btn-emerg active" : "btn-emerg";
     
     contact += `<div class="col-12 col-md-6">
-              <div class="card border-0 shadow-sm rounded-4 contact-card h-100 overflow-hidden">
+              <div class="card border-0 rounded-4 contact-card h-100 overflow-hidden">
                 <div class="card-body p-4">
                   <div class="d-flex align-items-start gap-3">
                     <div class="position-relative flex-shrink-0">
@@ -302,10 +302,10 @@ function display(searchTerm = "") {
                     <button class="btn btn-action-icon ${emergBtnClass}" onclick="toggleStatus(${i}, 'isEmergency')">
                       <i class="fa-solid fa-heart-pulse"></i>
                     </button>
-                    <button class="btn btn-action-icon btn-edit text-muted" onclick="updateContact(${i})">
+                    <button class="btn btn-action-icon btn-edit" onclick="updateContact(${i})">
                       <i class="fa-solid fa-pencil"></i>
                     </button>
-                    <button class="btn btn-action-icon btn-delete text-muted" onclick="deleteContact(${i})">
+                    <button class="btn btn-action-icon btn-delete" onclick="deleteContact(${i})">
                       <i class="fa-solid fa-trash-can"></i>
                     </button>
                   </div>
